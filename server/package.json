@@ -1,0 +1,30 @@
+{
+  "name": "stock-alert-server",
+  "version": "1.0.0",
+  "description": "Backend server for sending stock alerts via email with Resend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1",
+    "node-cron": "^4.2.1",
+    "resend": "^2.0.0",
+    "vite_react_shadcn_ts": "file:.."
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "email",
+    "alerts",
+    "stock",
+    "resend"
+  ],
+  "author": "FlowForge Supply Chain",
+  "license": "MIT"
+}
